@@ -1,0 +1,19 @@
+# Виртуальное окружение
+venv/
+env/
+.env
+
+# Байт-код Python
+__pycache__/
+*.pyc
+
+# База данных 
+*.db
+*.sqlite3
+
+# Системные файлы Mac
+.DS_Store
+
+# Папки IDE
+.vscode/
+.idea/
